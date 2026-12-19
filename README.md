@@ -8,6 +8,9 @@
 - 管理頁功能展示：https://shida-demo.pages.dev/roster.html
 - 正式版 repo（私有）：shida-countdown、shida-roster
 
+![家屬倒數看板示範](images/countdown.png)
+![管理頁功能展示](images/roster.png)
+
 ## 這是什麼
 
 長照日照中心接送專用的即時倒數系統。司機出發前輸入第一站分鐘數開始倒數，家屬打開看板連結，就能看到自己長輩還剩幾分鐘、預計幾點到；車到站會標示「車到」，停等紅燈或上下車時倒數自動凍結，不會亂跳。
