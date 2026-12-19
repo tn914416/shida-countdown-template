@@ -11,6 +11,11 @@
 ![家屬倒數看板示範](images/countdown.png)
 ![管理頁功能展示](images/roster.png)
 
+### 手機版畫面
+
+<img src="images/countdown-mobile.png" width="320" alt="家屬看板手機版截圖">
+<img src="images/roster-mobile.png" width="320" alt="管理頁手機版截圖">
+
 ## 這是什麼
 
 長照日照中心接送專用的即時倒數系統。司機出發前輸入第一站分鐘數開始倒數，家屬打開看板連結，就能看到自己長輩還剩幾分鐘、預計幾點到；車到站會標示「車到」，停等紅燈或上下車時倒數自動凍結，不會亂跳。
